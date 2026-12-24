@@ -26,7 +26,7 @@ The idea: a developer picks a template in Backstage, and the platform creates a 
 - **Supply chain:** Zot registry, cosign signing, SBOM, rootless builds with buildah
 - **Security scanning:** gitleaks, kics and checkov run from own signed images by a reusable workflow, on the home runner without docker
 - **Hosts:** Ansible
-- **Remote access:** Tailscale subnet router on the server node, set up by Ansible; from outside the home network only HTTPS ingress, the Kubernetes API and SSH to the nodes are reachable
+- **Remote access:** Tailscale subnet router
 - **Portal:** Backstage
 
 ## Repositories

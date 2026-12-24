@@ -26,7 +26,7 @@
 - **Supply chain:** реестр Zot, подпись cosign, SBOM, rootless-сборка через buildah
 - **Сканирование безопасности:** gitleaks, kics и checkov запускаются из собственных подписанных образов reusable workflow на домашнем раннере без docker
 - **Хосты:** Ansible
-- **Удалённый доступ:** subnet router Tailscale на server-ноде, настраивается Ansible; извне домашней сети доступны только HTTPS ingress, Kubernetes API и SSH на ноды
+- **Удалённый доступ:** subnet router Tailscale
 - **Портал:** Backstage
 
 ## Репозитории
