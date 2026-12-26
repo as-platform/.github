@@ -30,7 +30,7 @@
 - **GitOps:** Argo CD (app-of-apps, ApplicationSet), OpenBao, External Secrets Operator
 - **CI/CD:** GitHub Actions, переиспользуемые actions, self-hosted раннеры на KEDA со scale-to-zero
 - **Supply chain:** реестр Zot, подпись cosign, SBOM, rootless-сборка через buildah
-- **Сканирование безопасности:** gitleaks, kics и checkov запускаются из собственных подписанных образов reusable workflow на домашнем раннере без docker
+- **Сканирование безопасности:** gitleaks, kics, checkov и trivy запускаются из собственных подписанных образов reusable workflow на домашнем раннере без docker
 - **Хосты:** Ansible
 - **Удалённый доступ:** subnet router Tailscale
 - **Портал:** Backstage
@@ -44,7 +44,7 @@
 | [`ci-templates`](https://github.com/as-platform/ci-templates)               | Переиспользуемые CI-actions                                              | работает            |
 | [`backstage`](https://github.com/as-platform/backstage)                     | Портал разработчика                                                      | работает            |
 | [`backstage-templates`](https://github.com/as-platform/backstage-templates) | Шаблоны репозиториев и skeletons                                         | работает            |
-| [`security-pipeline`](https://github.com/as-platform/security-pipeline)     | Reusable workflow: сканы gitleaks, kics и checkov из подписанных образов | работает (секреты, IaC) |
+| [`security-pipeline`](https://github.com/as-platform/security-pipeline)     | Reusable workflow: сканы секретов, IaC, зависимостей и образов, гейт     | работает            |
 | `golden-images`                                                             | Базовые образы и образы сканеров: cosign, SBOM, rootless buildah, hadolint | работает, приватный |
 | `helm-charts`                                                               | Общий Helm-чарт `app`: Deployment, Service, Ingress, ScaledObject с cron | работает, приватный |
 

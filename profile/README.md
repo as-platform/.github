@@ -30,7 +30,7 @@ The idea: a developer picks a template in Backstage, and the platform creates a 
 - **GitOps:** Argo CD (app-of-apps, ApplicationSet), OpenBao, External Secrets Operator
 - **CI/CD:** GitHub Actions, reusable actions, self-hosted runners on KEDA with scale-to-zero
 - **Supply chain:** Zot registry, cosign signing, SBOM, rootless builds with buildah
-- **Security scanning:** gitleaks, kics and checkov run from own signed images by a reusable workflow, on the home runner without docker
+- **Security scanning:** gitleaks, kics, checkov and trivy run from own signed images by a reusable workflow, on the home runner without docker
 - **Hosts:** Ansible
 - **Remote access:** Tailscale subnet router
 - **Portal:** Backstage
@@ -44,7 +44,7 @@ The idea: a developer picks a template in Backstage, and the platform creates a 
 | [`ci-templates`](https://github.com/as-platform/ci-templates)               | Reusable CI actions                                                           | working          |
 | [`backstage`](https://github.com/as-platform/backstage)                     | Developer portal                                                              | working          |
 | [`backstage-templates`](https://github.com/as-platform/backstage-templates) | Repository templates and skeletons                                            | working          |
-| [`security-pipeline`](https://github.com/as-platform/security-pipeline)     | Reusable workflow: gitleaks, kics and checkov scans from signed images        | working (secrets, IaC) |
+| [`security-pipeline`](https://github.com/as-platform/security-pipeline)     | Reusable workflow: secrets, IaC, dependency and image scans, quality gate     | working          |
 | `golden-images`                                                             | Base images and scanner images: cosign, SBOM, rootless buildah, hadolint      | working, private |
 | `helm-charts`                                                               | Shared Helm chart `app`: Deployment, Service, Ingress, ScaledObject with cron | working, private |
 
