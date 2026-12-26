@@ -11,7 +11,13 @@ Nodes:
 
 The idea: a developer picks a template in Backstage, and the platform creates a repository, wires up CI/CD and security, builds a signed image and rolls it out through GitOps.
 
+## Architecture
+
+![Cluster architecture: GitHub, K3s cluster components and two nodes](assets/cluster-architecture.png)
+
 ## How it works
+
+![Delivery flow: eight steps from a Backstage template to a deploy by Argo CD](assets/delivery-flow.png)
 
 1. In Backstage you choose a template (a Go or Python backend, a React frontend or a monorepo), a name, an owner and whether to deploy to dev.
 2. A service repository is created with workflows from `ci-templates`, plus a pull request to `k3s` with `apps/<name>/`.
